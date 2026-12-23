@@ -25,4 +25,9 @@ _ide_helper.php
 Homestead.json
 Homestead.yaml
 Thumbs.db
-`n/storage/*.jpg`n/storage/*.png`n/storage/*.html`n/storage/*.cjs`n/storage/*-path.txt
+
+/storage/*.jpg
+/storage/*.png
+/storage/*.html
+/storage/*.cjs
+/storage/*-path.txt
