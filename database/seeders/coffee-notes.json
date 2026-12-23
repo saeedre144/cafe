@@ -1,0 +1,90 @@
+{
+  "colombia": {
+    "aroma": "مرکبات و شکلات ملایم",
+    "sample": "https://www.lawcoffee.com/en-us/products/green-coffee-huila-colombia-5lb"
+  },
+  "brazil": {
+    "aroma": "شکلات، گردو و شکر قهوه‌ای",
+    "sample": "https://www.genuineorigin.com/brazil-cerrado-natural-17-18-2026"
+  },
+  "ethiopia": {
+    "aroma": "یاس و مرکبات",
+    "sample": "https://www.whittard.com/products/ethiopia-yirgacheffe-coffee"
+  },
+  "india": {
+    "aroma": "گردو و بادام‌زمینی",
+    "sample": "https://www.jacoffee.com/products/unroasted-india-robusta-kaapi-royale-a-screen-17-green-coffee-beans-washed-retail"
+  },
+  "vietnam": {
+    "aroma": "شکلات تلخ و مغزهای برشته",
+    "sample": "https://specialtycoffee.stonex.com/products/robusta-grade-1-washed-sc-15"
+  },
+  "uganda": {
+    "aroma": "شکلات تلخ و دارچین",
+    "sample": "https://usecommex.use.or.ug/wp-content/uploads/2026/10/USE-Commex-Coffee-Profile.pdf#page=5"
+  },
+  "indonesia": {
+    "aroma": "چوب سدر و شکلات تلخ",
+    "sample": "https://inaexport.id/front_end/product/14911"
+  },
+  "india-pb": {
+    "aroma": "کاکائو و ادویه ملایم",
+    "sample": "https://versagrowthventures.in/traders/robusta-pb-natural-india-2026"
+  },
+  "vietnam-pb": {
+    "aroma": "شکلات تلخ و چوب",
+    "sample": "https://haliocoffee.com/san-pham/robusta-culi-clean-grade-1-vietnam/"
+  },
+  "java": {
+    "aroma": "مغزها و شکلات تلخ",
+    "sample": "https://stradacoffee.com/product/java-robusta/"
+  },
+  "tanzania": {
+    "aroma": "شکلات تلخ و شاه‌بلوط",
+    "sample": "https://www.goteborg.ffcr.se/en/products/robusta-tanzania-mellanrost-bryggmalet-eko-325138/"
+  },
+  "cameroon": {
+    "aroma": "کاکائو و جوز هندی",
+    "sample": "https://www.elkaffee.com/unsere-partner/robusta-cameroon/"
+  },
+  "guatemala": {
+    "aroma": "شکلات و سیب سبز",
+    "sample": "https://www.genuineorigin.com/guatemala-washed-shb-ep-2025"
+  },
+  "costa-rica": {
+    "aroma": "شکلات شیری و نارنگی",
+    "sample": "https://www.genuineorigin.com/costa-rica-perez-zeledon-washed-shb-ep-2025"
+  },
+  "kenya": {
+    "aroma": "انگور فرنگی قرمز و سیب",
+    "sample": "https://www.genuineorigin.com/kenya-ab-kikima-fcs-2023"
+  },
+  "peru": {
+    "aroma": "شکلات تلخ و چای سبز",
+    "sample": "https://www.genuineorigin.com/peru-organic-minca-g1-washed-shb-ep-2026"
+  },
+  "honduras": {
+    "aroma": "کاکائو و پرتقال",
+    "sample": "https://benchmarkcoffeetraders.com/honduras/"
+  },
+  "rwanda": {
+    "aroma": "سیب سبز و چای سیاه",
+    "sample": "https://www.smallbatchroasting.co.uk/product/rwanda-twongerekawa-women-farmed/"
+  },
+  "mexico": {
+    "aroma": "بادام و شکر قهوه‌ای",
+    "sample": "https://www.genuineorigin.com/mexico-chiapas-highlands-washed-shg-2025"
+  },
+  "el-salvador": {
+    "aroma": "کارامل و شکلات شیری",
+    "sample": "https://morebeer.com/products/el-salvador-apaneca-green-coffee-beans?variant=51914999136545"
+  },
+  "sumatra": {
+    "aroma": "بادام و علف لیمو",
+    "sample": "https://www.tabeanco.com/products/sumatra"
+  },
+  "nicaragua": {
+    "aroma": "کارامل و میوه خشک",
+    "sample": "https://www.genuineorigin.com/nicaragua-la-bastilla-las-brisas-centroamericano-washed-shg-ep-2025"
+  }
+}
